@@ -1,0 +1,23 @@
+[project]
+name = "OpsAgentRunner"
+version = "0.1.0"
+description = "Support agent"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.165.2",
+    "httpx>=0.29.0",
+    "ollama>=0.6.5",
+    "pydantic>=2.14.4",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"
